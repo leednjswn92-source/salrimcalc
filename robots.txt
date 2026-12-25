@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://leednjswn92-source.github.io/salrimcalc/sitemap.xml
